@@ -20,6 +20,7 @@ name = "Tarini Kakkar"                # ← Required. Everything else is optiona
 # A short phrase describing you. Shows up big at the top of most templates.
 tagline = "Student & Multimedia Journalist"
 location = "Berkeley, California"
+location = "Delhi NCR, India"
 
 # ── For search engines only (optional) ──────────────────────
 #
