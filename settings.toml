@@ -18,8 +18,7 @@
 name = "Tarini Kakkar"                # ← Required. Everything else is optional.
 
 # A short phrase describing you. Shows up big at the top of most templates.
-tagline = "Multimedia journalist telling the East Bay's stories"
-
+tagline = "Student & Multimedia Journalist"
 location = "Berkeley, California"
 
 # ── For search engines only (optional) ──────────────────────
@@ -29,7 +28,7 @@ location = "Berkeley, California"
 # that read the web, can tell who you are and where you work.
 # Fill them in if they apply to you. If not, leave them empty.
 
-job_title = "Multimedia Journalist"     # Your role, like "Reporter" or "Photojournalist"
+job_title = "Multimedia Journalist, Reporter"     # Your role, like "Reporter" or "Photojournalist"
 employer = "UC Berkeley Student"      # Where you work, intern, or freelance most
 
 # ── The look of your site ───────────────────────────────────
