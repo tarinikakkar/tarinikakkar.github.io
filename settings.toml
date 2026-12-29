@@ -43,19 +43,17 @@ employer = "UC Berkeley Student"      # Where you work, intern, or freelance mos
 #   "signal"     – huge bold headline, then a bright yellow band
 #   "harbor"     – deep teal with a portrait sidebar and serif type
 
-template = "ivory"
+template = "signal"
 
 # ── How people reach you ────────────────────────────────────
 
 email = "tarini.kakkar@berkeley.edu"
-phone = ""                          # e.g. "(510) 555-0123" — or leave empty
+phone = "+1 (848) 327 3074"                          # e.g. "(510) 555-0123" — or leave empty
 
 # Paste any social media links here, one per line between the brackets.
 # The right icon appears automatically.
 socials = [
-  "https://www.instagram.com/example",
-  "https://www.linkedin.com/in/example",
-  "https://bsky.app/profile/example.bsky.social",
+  "https://www.linkedin.com/in/tarinikakkar",
 ]
 
 # ── Photos and files ────────────────────────────────────────
@@ -64,7 +62,7 @@ socials = [
 # file's name here.
 
 banner_photo = "media/banner.jpg"   # A portrait or banner photo of you
-resume = "media/resume.pdf"         # A PDF of your resume (adds a Resume button)
+resume = ""        # A PDF of your resume (adds a Resume button)
 favicon = ""                        # Tiny browser-tab icon. Empty = made for you
 
 # ── About you ───────────────────────────────────────────────
@@ -73,19 +71,11 @@ favicon = ""                        # Tiny browser-tab icon. Empty = made for yo
 # A blank line starts a new paragraph.
 
 bio = """
-I'm a journalism student at UC Berkeley with a focus on multimedia
-storytelling. I grew up in Fresno, where the kitchen radio was
-always tuned to the news. I've been hooked ever since.
-
-My reporting covers housing, transportation and food access in the East
-Bay. I write for Richmond Confidential and spent last summer as a
-reporting intern with the SF Chronicle, where I learned that the best
-stories usually start at a bus stop, a taquería or a city council
-meeting that runs past midnight.
-
-When I'm not reporting, you'll find me photographing high school
-soccer, digging through city budget PDFs, or hunting down the Bay
-Area's best al pastor.
+I'm a student at the University of California, Berkeley double majoring in Cognitive Science and English. 
+I'm interested in community and data-driven reporting across print, audio, and video platforms.
+I grew up in Delhi NCR, India, with an ingrained appreciation for political and culture journalism.
+The Bay Area gave me an expanded platform to engage with student media, and I now spend much of my time juggling
+academia, student organization meetings, and coffee runs.
 """
 
 # Optional extra line at the bottom of every page.
